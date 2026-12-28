@@ -1,0 +1,6 @@
+priority,field_id,status,dap,stage_risk,catch_rate,reasons,simulated
+1,C,Scout,13,Critical,2.58,field catch rate 2.58 >= 2.0,True
+2,A,Scout,28,High,2.73,field catch rate 2.73 >= 2.0,False
+3,D,Watch,23,High,0.52,trap Q7 (2.58/day) is 24.1 m away,True
+4,B,Watch,15,High,no data,trap Q1 (3.42/day) is 17.5 m away; no baited trap in field,True
+5,E,No coverage,43,Moderate,no data,no baited trap in field,True
