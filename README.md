@@ -6,7 +6,7 @@
 
 *This project develops an object-oriented Python application that ranks corn fields for fall armyworm scouting. It combines pheromone trap catches, distance to high-catch traps in neighboring fields, and crop age from days after planting, using transparent rules and file-based GIS data. The result is a ranked scouting table and an interactive map.*
 
-## Research Question
+## Research Question and Approach
 How can trap catch rate, trap-field distance and crop age be combined in an object-oriented Python application to rank corn fields for fall armyworm scouting?
 
 **Decision rule:** high catch + nearby + young corn = scout first.
